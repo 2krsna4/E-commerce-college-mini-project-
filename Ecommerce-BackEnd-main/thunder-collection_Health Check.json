@@ -1,0 +1,23 @@
+{
+    "clientName": "Thunder Client",
+    "collectionName": "Health Check",
+    "collectionId": "ce7d339c-f72e-444e-ba20-23f9570055c4",
+    "dateExported": "2025-08-21T13:01:07.265Z",
+    "version": "1.2",
+    "folders": [],
+    "requests": [
+        {
+            "_id": "2b59b591-c44a-44a3-9a16-c1d9a8d1306c",
+            "colId": "ce7d339c-f72e-444e-ba20-23f9570055c4",
+            "containerId": "",
+            "name": "http://localhost:5000",
+            "url": "http://localhost:5000",
+            "method": "GET",
+            "sortNum": 10000,
+            "created": "2025-08-21T12:51:31.796Z",
+            "modified": "2025-08-21T12:51:31.796Z",
+            "headers": []
+        }
+    ],
+    "ref": "AIKsx8pZgBhR1pxJdLyhtL4WeJEqinjs5kpmqKVEsSlEoALMI8fSwHYxBsQiumO6OBY7Z3MHW5eTknOgBPTrkg"
+}

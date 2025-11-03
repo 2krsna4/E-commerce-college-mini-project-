@@ -1,0 +1,24 @@
+{
+    "info": {
+        "_postman_id": "21e09b4e-3622-408c-9556-06d728600a00",
+        "name": "Health Check",
+        "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+        "description": ""
+    },
+    "item": [
+        {
+            "name": "http://localhost:5000",
+            "request": {
+                "method": "GET",
+                "url": {
+                    "raw": "http://localhost:5000",
+                    "protocol": "http",
+                    "host": [
+                        "localhost"
+                    ],
+                    "port": "5000"
+                }
+            }
+        }
+    ]
+}
